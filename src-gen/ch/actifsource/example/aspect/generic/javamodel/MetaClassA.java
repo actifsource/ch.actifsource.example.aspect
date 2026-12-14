@@ -24,6 +24,10 @@ public class MetaClassA extends DynamicResource implements IMetaClassA {
     super(IMetaClassA.TYPE_ID);
   }
   
+  public MetaClassA(ch.actifsource.core.Resource resource) {
+    super(resource, IMetaClassA.TYPE_ID);
+  }
+  
   public MetaClassA(IDynamicResourceRepository resourceRepository, ch.actifsource.core.Resource resource) {
     super(resourceRepository, resource, IMetaClassA.TYPE_ID);
   }
@@ -179,4 +183,4 @@ public class MetaClassA extends DynamicResource implements IMetaClassA {
   }
 
 }
-/* Actifsource ID=[4d723cb5-db37-11de-82b8-17be2e034a3b,d892abe0-dae9-11ee-97c3-13c50e3e283f,jJxOt0AGzYaQUAUriTwaKbDhvUE=] */
+/* Actifsource ID=[4d723cb5-db37-11de-82b8-17be2e034a3b,d892abe0-dae9-11ee-97c3-13c50e3e283f,9dyumKqnfFQ5d7ayyU8YiRn2VIM=] */
